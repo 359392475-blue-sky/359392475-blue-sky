@@ -24,6 +24,14 @@
 
 浩宇（也叫完美派活，英文名 Hugo）是一个 Mac 应用。你在屏幕上演示一遍，再讲一讲重点，它会整理成一份工作包，交给桌面 AI 接着做。它跟那个做网站的 Hugo 不是同一个东西。官网是 [haoyu.lowpower.me](https://haoyu.lowpower.me/)。更细的介绍在 [apps/浩宇.md](apps/浩宇.md)。
 
+## 兔子桃桃
+
+兔子桃桃是我做的 Apple Watch 录音应用，2026 年 12 月在中国大陆 App Store 上架。抬腕就能在手表上录音，录完在配对的 iPhone 上回听、分享。想在 Mac 上整理的话，可以另装免费的 Mac 配套预览版，它通过 iCloud 接收录音，在本机离线转写，再把你选中的内容交给常用的 AI，帮你回顾一天。免费，没有订阅。Mac 版需要 Apple 芯片和 macOS 14 或更新版本。App Store 页面是 [id6826778348](https://apps.apple.com/cn/app/id6826778348)，帮助页在 [lowpower.me/watch-recorder](https://lowpower.me/watch-recorder/)，说明仓库是 [taotao-watch-recorder](https://github.com/359392475-blue-sky/taotao-watch-recorder)。
+
+## 蓝天工具箱
+
+[lowpower.me/tools](https://lowpower.me/tools/) 是我给 Mac 工具和 AI 工具授课准备的页面，叫「蓝天工具箱」。里面有小米许愿棒套装、浩宇流程搭建，还有内测中的印记 Mac 版。印记可以把录音卡、录音豆导出的录音导进 Mac，选一天或一段录音提问，点时间能回听原话，也能生成日报。课后工具是松鼠截图 F6 和气球待办。说明仓库是 [bluesky-toolbox](https://github.com/359392475-blue-sky/bluesky-toolbox)。
+
 ---
 
 主页上还有一些别的小作品。开源的比如 [蓝鲸录音](https://github.com/359392475-blue-sky/lossless-system-audio-recorder)、[Always Yes](https://github.com/359392475-blue-sky/always-yes)，GitHub 上可以直接看。
