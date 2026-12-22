@@ -32,6 +32,10 @@
 
 [lowpower.me/tools](https://lowpower.me/tools/) 是我给 Mac 工具和 AI 工具授课准备的页面，叫「蓝天工具箱」。里面有小米许愿棒套装、浩宇流程搭建，还有内测中的印记 Mac 版。印记可以把录音卡、录音豆导出的录音导进 Mac，选一天或一段录音提问，点时间能回听原话，也能生成日报。课后工具是松鼠截图 F6 和气球待办。说明仓库是 [bluesky-toolbox](https://github.com/359392475-blue-sky/bluesky-toolbox)。
 
+## 打字记录
+
+打字记录（英文名 Typing Journal）是我做的 Mac 本地输入日记，旧版叫「输入记录法」。开启记录后，你在不同应用里写下的话会按天留在这台 Mac 上，只记得几个词也能跨日期找回原句，还能按应用回看、挑选片段导出 Markdown。它不是输入法。记录按天存成本机的 Markdown 文件，不会主动上传。当前版本 1.1.0，需要 macOS 14 或更新版本，Apple 芯片和 Intel 通用。官网和下载在 [lowpower.me/projects/input-journal](https://lowpower.me/projects/input-journal/)，说明仓库是 [input-journal-for-mac](https://github.com/359392475-blue-sky/input-journal-for-mac)。
+
 ---
 
 主页上还有一些别的小作品。开源的比如 [蓝鲸录音](https://github.com/359392475-blue-sky/lossless-system-audio-recorder)、[Always Yes](https://github.com/359392475-blue-sky/always-yes)，GitHub 上可以直接看。
