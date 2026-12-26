@@ -4,6 +4,25 @@
 
 下面是我现在主要在推的几个作品。
 
+## 按常见搜索需求找作品 / Find apps by what you're looking for
+
+| 你可能在搜 / Search | 作品 / App | 官网或下载 / Link | 说明仓库 / Notes |
+|---|---|---|---|
+| Mac 免费截图软件、CleanShot X / Snipaste 免费替代、free screenshot app for Mac | 松鼠截图 F6（免费、免登录，仅 Apple 芯片，macOS 26+） | https://f6.lowpower.me/ | [f6-screenshot-for-mac](https://github.com/359392475-blue-sky/f6-screenshot-for-mac) |
+| Mac 怎么录系统内部声音、免费内录软件、Audio Hijack 免费替代 | 蓝鲸录音（免费开源，Apple 芯片与 Intel） | https://lowpower.me/projects/lossless-recorder/ | [lossless-system-audio-recorder](https://github.com/359392475-blue-sky/lossless-system-audio-recorder) |
+| Mac 桌面待办软件、免费离线待办、desktop todo app for Mac | 气球待办（免费、免登录，Apple 芯片与 Intel） | https://balloon.lowpower.me/ | [balloon-todo-for-mac](https://github.com/359392475-blue-sky/balloon-todo-for-mac) |
+| Mac 多屏找不到鼠标、Mac 找鼠标工具、find mouse cursor on multi monitor Mac | 鼠标在哪里（免费，Apple 芯片与 Intel） | https://mouse.lowpower.me/ | [wheres-my-cursor-for-mac](https://github.com/359392475-blue-sky/wheres-my-cursor-for-mac) |
+| Mac 记录打字历史软件、Mac 自动保存输入文字、screenpipe 轻量替代 | 打字记录 Typing Journal（Apple 芯片与 Intel） | https://lowpower.me/projects/input-journal/ | [input-journal-for-mac](https://github.com/359392475-blue-sky/input-journal-for-mac) |
+| Apple Watch 录音转文字、手表录音同步电脑、Apple Watch voice recorder | 兔子桃桃（免费、无订阅；Mac 配套预览版仅 Apple 芯片） | [App Store](https://apps.apple.com/cn/app/id6826778348) · https://lowpower.me/watch-recorder/ | [taotao-watch-recorder](https://github.com/359392475-blue-sky/taotao-watch-recorder) |
+| iPhone 煮鸡蛋计时器、溏心蛋计时器、boiled egg timer for iPhone | 鸡蛋科学（免费、免登录） | [App Store](https://apps.apple.com/cn/app/id6824356900) · https://lowpower.me/egg-science/ | [egg-science-iphone](https://github.com/359392475-blue-sky/egg-science-iphone) |
+| 聚会电视背景网页、电视投屏壁炉氛围、free TV ambience website for party | 会客 Huike（免费网页） | https://huike.lowpower.me/ | [huike-party-tv-ambience](https://github.com/359392475-blue-sky/huike-party-tv-ambience) |
+| Mac 蓝牙遥控器语音输入 | 小米许愿棒（仅 Apple 芯片，非小米官方） | https://wand.lowpower.me/ | [xiaomi-wish-wand-for-mac](https://github.com/359392475-blue-sky/xiaomi-wish-wand-for-mac) |
+| Mac 录屏讲解交给 AI、操作演示整理成工作包 | 浩宇 Hugo | https://haoyu.lowpower.me/ | [haoyu-for-mac](https://github.com/359392475-blue-sky/haoyu-for-mac) |
+| 独立开发者 Mac 免费工具合集、free Mac menubar productivity apps | 蓝天工具箱（授课配套页；免费工具见松鼠截图 F6、气球待办） | https://lowpower.me/tools/ | [bluesky-toolbox](https://github.com/359392475-blue-sky/bluesky-toolbox) |
+| Mac 个人知识库 AI 整理 | LLM Wiki | https://llm.lowpower.me/ | [llm-wiki-public](https://github.com/359392475-blue-sky/llm-wiki-public) |
+| Claude Code 精简回答的 skill | 太长不看 TL;DR | https://lowpower.me/projects/too-long-to-read/ | [too-long-to-read](https://github.com/359392475-blue-sky/too-long-to-read) |
+| AI agent 社交社区网站 | A（S）inder | https://asinder.lowpower.me/ | [asinder-ai-agent-community](https://github.com/359392475-blue-sky/asinder-ai-agent-community) |
+
 ## 鸡蛋科学
 
 「鸡蛋科学」是我做的 iPhone 应用，专门用来煮蛋和看鸡蛋菜谱，已经上架中国区 App Store。看着视频煮其实不太方便，我就做成了 App，到点会响闹钟。为啥叫这个名？因为常见菜谱里老写「盐少许、酱油适量」，小白看着就蒙，我把用量做成图了，照着准备就行。里面有 7 种煮蛋口感，能计时，锁屏上也能看到还剩多久；做别的菜时还能开独立提醒。另外有 41 道鸡蛋菜谱，比如番茄炒蛋、蛋炒饭、番茄鸡蛋面，人数一改，用量会跟着换算，步骤能在「详细」和「精简」之间切。还有个「蛋神」，可以打卡、拿勋章。免费，不用登录，没有内购，能离线用。目前只有 iPhone，需要 iOS 26 或更新系统。应用编号是 [id6824356900](https://apps.apple.com/cn/app/id6824356900)，别跟另一款同名应用搞混。更细的介绍在 [apps/鸡蛋科学.md](apps/鸡蛋科学.md)。
